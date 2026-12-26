@@ -3,3 +3,4 @@
 .github/workflows/assign-pr.yml
 .github/workflows/shellcheck.yml
 .github/workflows/semantic.yml
+.github/workflows/review-pr.yml
